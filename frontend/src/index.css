@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-htext font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+
+  /* Focus ring for accessibility */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+@layer components {
+  /* Blueprint grid texture overlay */
+  .blueprint-grid {
+    background-image: var(--tw-gradient-stops);
+    background-image: 
+      repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(121,85,72,0.06) 39px, rgba(121,85,72,0.06) 40px),
+      repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(121,85,72,0.06) 39px, rgba(121,85,72,0.06) 40px);
+  }
+
+  /* Card style */
+  .card {
+    @apply bg-card border border-border rounded-2xl shadow-warm-sm;
+  }
+
+  /* Button primary */
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-xl font-sans font-medium
+           hover:bg-espresso transition-colors duration-200
+           focus-visible:outline-primary;
+  }
+
+  /* Button outline */
+  .btn-outline {
+    @apply border border-primary text-primary px-6 py-3 rounded-xl font-sans font-medium
+           hover:bg-primary hover:text-white transition-colors duration-200;
+  }
+
+  /* Section heading */
+  .section-heading {
+    @apply font-serif text-3xl md:text-4xl font-semibold text-espresso;
+  }
+
+  /* Number display */
+  .price-display {
+    @apply font-mono text-4xl font-medium text-espresso;
+  }
+
+  /* Form input */
+  .form-input {
+    @apply w-full px-4 py-3 rounded-xl border border-border bg-card
+           text-htext font-sans text-sm
+           focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary
+           transition-colors duration-150;
+  }
+
+  /* Form label */
+  .form-label {
+    @apply block text-sm font-medium text-htext mb-1;
+  }
+
+  /* Gold seal animation */
+  @keyframes sealStamp {
+    0%   { transform: scale(2) rotate(-10deg); opacity: 0; }
+    60%  { transform: scale(0.95) rotate(2deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  }
+
+  .seal-stamp {
+    animation: sealStamp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  /* Count-up number */
+  @keyframes countUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .count-up {
+    animation: countUp 0.4s ease-out forwards;
+  }
+
+  /* Scroll fade-in */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seal-stamp,
+    .count-up,
+    .fade-in-up {
+      animation: none;
+    }
+  }
+}

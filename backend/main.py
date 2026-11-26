@@ -102,24 +102,33 @@ app = FastAPI(
 
 
 # ── CORS ──────────────────────────────────────────────────────────────────
-# In production, set the FRONTEND_URL environment variable on Render to your
-# Vercel URL, e.g.  https://house-price-prediction-xyz.vercel.app
-_frontend_url = os.getenv("FRONTEND_URL", "")
+# FRONTEND_URL env var on Render = your exact Vercel production URL.
+# FRONTEND_URL_EXTRA can hold additional URLs (Vercel preview URLs, etc.)
+# We also allow all *.vercel.app origins so preview deployments work.
+_frontend_url       = os.getenv("FRONTEND_URL", "")
+_frontend_url_extra = os.getenv("FRONTEND_URL_EXTRA", "")
 
 _allowed_origins = [
-    "http://localhost:5173",   # Vite dev server
-    "http://localhost:3000",   # Fallback
+    "http://localhost:5173",
+    "http://localhost:3000",
     "http://127.0.0.1:5173",
+    "http://127.0.0.1:3000",
 ]
-if _frontend_url:
-    _allowed_origins.append(_frontend_url)
+for _url in [_frontend_url, _frontend_url_extra]:
+    if _url and _url not in _allowed_origins:
+        _allowed_origins.append(_url)
+
+# Use allow_origin_regex so all *.vercel.app preview URLs are accepted
+# without hardcoding every preview hash.
+_origin_regex = r"https://.*\.vercel\.app"
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_allowed_origins,
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origin_regex=_origin_regex,
+    allow_credentials=False,   # credentials=False is required when using regex
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Accept", "Authorization"],
 )
 
 

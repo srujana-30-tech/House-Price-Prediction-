@@ -1,0 +1,52 @@
+# ============================================================
+# HOMESCAPE AI — .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.env
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Kaggle Data (redistribution not permitted) ---
+dataset/train.csv
+dataset/test.csv
+dataset/sample_submission.csv
+dataset/data_description.txt
+
+# --- Kaggle submission ---
+submission.csv
+
+# --- Node / Frontend build ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log

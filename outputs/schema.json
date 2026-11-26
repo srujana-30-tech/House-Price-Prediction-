@@ -1,0 +1,217 @@
+{
+  "OverallQual": {
+    "type": "int",
+    "label": "Overall Quality",
+    "min": 1.0,
+    "max": 10.0,
+    "median": 6.0
+  },
+  "GrLivArea": {
+    "type": "int",
+    "label": "Above-Grade Living Area (sqft)",
+    "min": 334.0,
+    "max": 4476.0,
+    "median": 1461.5
+  },
+  "LotArea": {
+    "type": "int",
+    "label": "Lot Area (sqft)",
+    "min": 1300.0,
+    "max": 215245.0,
+    "median": 9475.0
+  },
+  "BedroomAbvGr": {
+    "type": "int",
+    "label": "Bedrooms Above Grade",
+    "min": 0.0,
+    "max": 8.0,
+    "median": 3.0
+  },
+  "FullBath": {
+    "type": "int",
+    "label": "Full Bathrooms",
+    "min": 0.0,
+    "max": 3.0,
+    "median": 2.0
+  },
+  "HalfBath": {
+    "type": "int",
+    "label": "Half Bathrooms",
+    "min": 0.0,
+    "max": 2.0,
+    "median": 0.0
+  },
+  "TotRmsAbvGrd": {
+    "type": "int",
+    "label": "Total Rooms Above Grade",
+    "min": 2.0,
+    "max": 14.0,
+    "median": 6.0
+  },
+  "YearBuilt": {
+    "type": "int",
+    "label": "Year Built",
+    "min": 1872.0,
+    "max": 2010.0,
+    "median": 1972.5
+  },
+  "YearRemodAdd": {
+    "type": "int",
+    "label": "Year Remodeled",
+    "min": 1950.0,
+    "max": 2010.0,
+    "median": 1994.0
+  },
+  "GarageCars": {
+    "type": "float",
+    "label": "Garage Capacity (cars)",
+    "min": 0.0,
+    "max": 4.0,
+    "median": 2.0
+  },
+  "GarageArea": {
+    "type": "float",
+    "label": "Garage Area (sqft)",
+    "min": 0.0,
+    "max": 1390.0,
+    "median": 479.5
+  },
+  "TotalBsmtSF": {
+    "type": "float",
+    "label": "Total Basement Area (sqft)",
+    "min": 0.0,
+    "max": 3206.0,
+    "median": 991.0
+  },
+  "1stFlrSF": {
+    "type": "int",
+    "label": "1st Floor Area (sqft)",
+    "min": 334.0,
+    "max": 3228.0,
+    "median": 1086.0
+  },
+  "2ndFlrSF": {
+    "type": "int",
+    "label": "2nd Floor Area (sqft)",
+    "min": 0.0,
+    "max": 2065.0,
+    "median": 0.0
+  },
+  "OpenPorchSF": {
+    "type": "int",
+    "label": "Open Porch Area (sqft)",
+    "min": 0.0,
+    "max": 547.0,
+    "median": 24.5
+  },
+  "Neighborhood": {
+    "type": "cat",
+    "label": "Neighborhood",
+    "categories": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ],
+    "mode": "NAmes"
+  },
+  "HouseStyle": {
+    "type": "cat",
+    "label": "House Style",
+    "categories": [
+      "1.5Fin",
+      "1.5Unf",
+      "1Story",
+      "2.5Fin",
+      "2.5Unf",
+      "2Story",
+      "SFoyer",
+      "SLvl"
+    ],
+    "mode": "1Story"
+  },
+  "BldgType": {
+    "type": "cat",
+    "label": "Building Type",
+    "categories": [
+      "1Fam",
+      "2fmCon",
+      "Duplex",
+      "Twnhs",
+      "TwnhsE"
+    ],
+    "mode": "1Fam"
+  },
+  "KitchenQual": {
+    "type": "cat",
+    "label": "Kitchen Quality",
+    "categories": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "mode": "TA"
+  },
+  "ExterQual": {
+    "type": "cat",
+    "label": "Exterior Quality",
+    "categories": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "mode": "TA"
+  },
+  "CentralAir": {
+    "type": "cat",
+    "label": "Central Air Conditioning",
+    "categories": [
+      "N",
+      "Y"
+    ],
+    "mode": "Y"
+  },
+  "Foundation": {
+    "type": "cat",
+    "label": "Foundation",
+    "categories": [
+      "BrkTil",
+      "CBlock",
+      "PConc",
+      "Slab",
+      "Stone",
+      "Wood"
+    ],
+    "mode": "PConc"
+  },
+  "MSSubClass": {
+    "type": "int",
+    "label": "Dwelling Type Code",
+    "min": 20.0,
+    "max": 190.0,
+    "median": 50.0
+  }
+}

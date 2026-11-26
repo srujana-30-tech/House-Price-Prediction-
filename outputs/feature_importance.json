@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "GrLivArea",
+    "importance": 0.061401
+  },
+  {
+    "feature": "OverallQual",
+    "importance": 0.048338
+  },
+  {
+    "feature": "2ndFlrSF",
+    "importance": 0.037813
+  },
+  {
+    "feature": "YearBuilt",
+    "importance": 0.034906
+  },
+  {
+    "feature": "OverallCond",
+    "importance": 0.03206
+  },
+  {
+    "feature": "TotalBsmtSF",
+    "importance": 0.031751
+  },
+  {
+    "feature": "1stFlrSF",
+    "importance": 0.024274
+  },
+  {
+    "feature": "Neighborhood",
+    "importance": 0.01208
+  },
+  {
+    "feature": "SaleCondition",
+    "importance": 0.009632
+  },
+  {
+    "feature": "YearRemodAdd",
+    "importance": 0.008013
+  },
+  {
+    "feature": "MSZoning",
+    "importance": 0.006704
+  },
+  {
+    "feature": "ScreenPorch",
+    "importance": 0.004442
+  },
+  {
+    "feature": "BsmtFinSF1",
+    "importance": 0.003974
+  },
+  {
+    "feature": "Functional",
+    "importance": 0.00378
+  },
+  {
+    "feature": "BsmtExposure",
+    "importance": 0.003688
+  },
+  {
+    "feature": "SaleType",
+    "importance": 0.003607
+  },
+  {
+    "feature": "LotArea",
+    "importance": 0.00337
+  },
+  {
+    "feature": "Exterior1st",
+    "importance": 0.003285
+  },
+  {
+    "feature": "GarageCars",
+    "importance": 0.003238
+  },
+  {
+    "feature": "BsmtFullBath",
+    "importance": 0.003131
+  },
+  {
+    "feature": "KitchenQual",
+    "importance": 0.003113
+  },
+  {
+    "feature": "GarageArea",
+    "importance": 0.002562
+  },
+  {
+    "feature": "Foundation",
+    "importance": 0.002376
+  },
+  {
+    "feature": "Condition1",
+    "importance": 0.002173
+  },
+  {
+    "feature": "BsmtUnfSF",
+    "importance": 0.001994
+  }
+]

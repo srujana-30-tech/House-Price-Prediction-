@@ -100,13 +100,23 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+
+# ── CORS ──────────────────────────────────────────────────────────────────
+# In production, set the FRONTEND_URL environment variable on Render to your
+# Vercel URL, e.g.  https://house-price-prediction-xyz.vercel.app
+_frontend_url = os.getenv("FRONTEND_URL", "")
+
+_allowed_origins = [
+    "http://localhost:5173",   # Vite dev server
+    "http://localhost:3000",   # Fallback
+    "http://127.0.0.1:5173",
+]
+if _frontend_url:
+    _allowed_origins.append(_frontend_url)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",   # Vite dev server
-        "http://localhost:3000",   # Fallback
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=_allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
